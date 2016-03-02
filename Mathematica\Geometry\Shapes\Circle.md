@@ -18,7 +18,7 @@ echo $circle->getArea(); // output: 78.5
 
 ### Circle::getPerimeter() : float
 
-Esse método tem como objetivo retornar o valor do perímetro do circulo. No caso a seguir, diremos que o raio tem a medida cinco, retornando então um perímetro de 31.4.
+Esse método tem como objetivo retornar o valor do perímetro do circulo tendo como base o tamanho do diâmetro ou raio. No caso a seguir, diremos que o raio tem a medida cinco, retornando então um perímetro de 31.4.
 
 ```php
 $circle = new Mathematica\Geometry\Shapes\Circle();
