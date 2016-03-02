@@ -17,7 +17,7 @@ echo $triangle->getArea(); // output: 24.20...
 
 ### IsoscelesTriangle::getPerimeter() : float
 
-Esse método tem como objetivo retornar a soma de todos os lados de um triângulo isósceles , ou seja, a soma da medida de todas as arestas, retornando assim, o valor do perímetro do mesmo. No caso a seguir, que o triangulo terá dois lados de 10 e um lado de 5 passado pelo construtor, retornando então um perímetro de 25.
+Esse método tem como objetivo retornar a soma de todos os lados de um triângulo isósceles , ou seja, a soma da medida de todas as arestas, retornando assim, o valor do perímetro do mesmo. No caso a seguir, o triangulo terá dois lados de 10 e um lado de 5 passado pelo construtor, retornando então um perímetro de 25.
 
 ```php
 $triangle = new Mathematica\Geometry\Shapes\IsoscelesTriangle(10,5);
