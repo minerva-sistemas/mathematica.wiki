@@ -6,7 +6,7 @@ Essa classe tem como objetivo automatizar os cálculos referentes as propriedade
 
 ### EquilateralTriangle::getArea() : float
 
-Esse método tem como objetivo, retornar o calculo da área de um triângulo equilátero tendo como base o tamanho das arestas, como no exemplo a seguir, onde informamos que o triangulo terá dez de lado passado pelo construtor, então, portanto, a área do mesmo deve ser cem.
+Esse método tem como objetivo, retornar o calculo da área de um triângulo equilátero tendo como base o tamanho das arestas, como no exemplo a seguir, onde informamos que o triangulo terá dez de lado passado pelo construtor, então, portanto, a área do mesmo deve ser 43.3...
 
 ```php
 $triangle = new Mathematica\Geometry\Shapes\EquilateralTriangle(10);
