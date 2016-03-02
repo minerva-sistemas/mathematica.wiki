@@ -6,7 +6,7 @@ Essa classe tem como objetivo automatizar os cálculos referentes as propriedade
 
 ### Circle::getArea() : float
 
-Esse método tem como objetivo, retornar o calculo da área de um circulo tendo como base o tamanho do diâmetro, como no exemplo a seguir, onde informamos que o quadrado terá dez de diâmetro, então, portanto, a área do mesmo deve ser 78.5.
+Esse método tem como objetivo, retornar o calculo da área de um circulo tendo como base o tamanho do diâmetro ou raio, como no exemplo a seguir, onde informamos que o quadrado terá dez de diâmetro, então, portanto, a área do mesmo deve ser 78.5.
 
 ```php
 $circle = new Mathematica\Geometry\Shapes\Circle();
