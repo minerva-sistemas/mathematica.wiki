@@ -4,7 +4,7 @@ Essa classe tem como objetivo automatizar os cálculos referentes as propriedade
 
 ## Métodos
 
-### Square::getArea() : bool
+### Square::getArea() : float
 
 Esse método tem como objetivo, retornar o calculo da área de um quadrado tendo como base o tamanho de uma aresta, como no exemplo a seguir, onde informamos que o quadrado terá dez de lado, então, portanto, a área do mesmo deve ser cem.
 
