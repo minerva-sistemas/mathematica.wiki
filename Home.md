@@ -12,4 +12,5 @@ O pacote de geometria da biblioteca tem como objetivo fornecer rotinas que autom
 * [[Mathematica\Geometry\Shapes\Retangle]]
 * [[Mathematica\Geometry\Shapes\EquilateralTriangle]]
 * [[Mathematica\Geometry\Shapes\IsoscelesTriangle]]
+* [[Mathematica\Geometry\Shapes\ScaleneTriangle]]
 * [[Mathematica\Geometry\Shapes\Circle]]
