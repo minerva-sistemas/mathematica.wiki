@@ -10,7 +10,6 @@ Esse método tem como objetivo, retornar o calculo da área de um quadrado tendo
 
 ```php
 $square = new Mathematica\Geometry\Shapes\Square();
-$square = new Square();
 $square->setName('Quadrado de Testes');
 $square->setEdgeSize(10);
 
@@ -23,7 +22,6 @@ Esse método tem como objetivo retornar a soma de todos os lados de um quadrado,
 
 ```php
 $square = new Mathematica\Geometry\Shapes\Square();
-$square = new Square();
 $square->setName('Quadrado de Testes');
 $square->setEdgeSize(10);
 
