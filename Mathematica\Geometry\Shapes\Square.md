@@ -25,5 +25,5 @@ $square = new Mathematica\Geometry\Shapes\Square();
 $square->setName('Quadrado de Testes');
 $square->setEdgeSize(10);
 
-echo $square->getArea(); // output: 40
+echo $square->getPerimeter(); // output: 40
 ```
