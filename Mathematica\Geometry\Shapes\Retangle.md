@@ -10,9 +10,9 @@ Esse método tem como objetivo, retornar o calculo da área de um retângulo ten
 
 ```php
 $retangle = new Mathematica\Geometry\Shapes\Retangle();
-        $retangle->setName('Retangulo de Testes');
-        $retangle->setEdgeY(20);
-        $retangle->setEdgeX(35);
+$retangle->setName('Retangulo de Testes');
+$retangle->setEdgeY(20);
+$retangle->setEdgeX(35);
 
 echo $retangle->getArea(); // output: 700
 ```
@@ -23,9 +23,9 @@ Esse método tem como objetivo retornar a soma de todos os lados de um retângul
 
 ```php
 $retangle = new Mathematica\Geometry\Shapes\Retangle();
-        $retangle->setName('Retangulo de Testes');
-        $retangle->setEdgeY(20);
-        $retangle->setEdgeX(35);
+$retangle->setName('Retangulo de Testes');
+$retangle->setEdgeY(20);
+$retangle->setEdgeX(35);
 
 echo $square->getPerimeter(); // output: 110
 ```
